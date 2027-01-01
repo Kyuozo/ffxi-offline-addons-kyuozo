@@ -43,9 +43,12 @@ Offline, 2027-01-01, with the v0.5.10 server files:
 - Full pack run: 40 of 42 test files pass. `test_rehook72.py` and `test_after_update.py` (both GearSync) fail, with the same
   failing tests in the unchanged v4.85 pack.
 
-In game (server log, 2027-01-01):
-- Curio: all merit camp and merit zone monsters came up, and entering and leaving the merit zone works.
+In game, 2027-01-01:
+- Curio (server log): all merit camp and merit zone monsters came up, and entering and leaving the merit zone works.
+- Endgame Zone: a player saw the monsters appear. The server log shows v0.22.2 placing its bosses in every zone that had
+  started, including 21 in Ceizak Battlegrounds, with no "has no mob template" line.
 
 Not confirmed in game:
 - Curio: a fight to the end, EXP, and monsters coming back after 60 seconds.
-- Endgame Zone: nothing checked in game yet.
+- Endgame Zone: a fight to the end, rewards, and zones nobody has entered yet (many start only on the first visit). The log
+  read for this note has no line for the three Reisenjima camps.
