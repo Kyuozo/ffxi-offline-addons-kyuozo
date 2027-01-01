@@ -1,0 +1,88 @@
+GearSync+ friend pack v4.85  (built 2027-01-01)
+=====================================================================================================
+For XI: Forever Offline (made on server XI: Forever Offline server v0.5.8). Everything below installs with ONE double-click.
+ - GearSync+        level 76-99 gear wearable at 75 with its stats restored, !gshastecheck, LuAshitacast,
+                    the /gsgear gear menu, Odyssey rank 30 augments (level-75 scaled), and for your squad:
+                    every Phantom Roll learned + automaton skills at the level cap + every quest weapon skill
+                    (empyrean, mythic, relic quest, merit) learned by you and your squad, and every weapon skill
+                    usable at the level-75 skill cap. Prime weapons: the last stage is stronger, and they grant their weapon skill.
+                    Later gear is complete: looks and effects of the Reforged and Limbus armor, stronger Odyssey and Sortie sets,
+                    and level-75 rank 15 augments on Relic, Mythic, Empyrean, Aeonic and Ergon weapons.
+ - Curio Merchant   /curio shop + junk list + Growth gear + EXP camps + Travel page.
+ - Augment Artisan+ /augment: augment any gear, 75-era caps (also a tab in the Battle Pilot Desk).
+ - Battle Pilot     /pilot auto combat (gambits), parser, and the Battle Pilot Desk window.
+ - VanaBar          /vb crossbar + VanaKeys.
+ - PartyFrame       /pf party list.      - MapFrame   /mf minimap frame.
+ - Puppet Heal      lets the squad's Puppetmaster automaton heal and remove bad effects.
+ - Blue Mage Plus   later blue magic spells learnable at level 75 (+ Unbridled Learning).
+ - CatsEye Damage   damage formulas like CatsEyeXI (OFF until you switch it on: Desk, or choose catseye_damage on).
+ - CatsEye Jobs     CatsEyeXI job abilities, recasts, traits, skills and merits at 75 (OFF until you switch it on: Desk, or choose catseye_jobs on).
+ - CatsEye Monsters CatsEyeXI monster levels and caster MP (OFF until you switch it on: Desk, or choose catseye_monsters on).
+ - Endgame Zone     an endgame instance with an Odyssey gear shop (OFF until you switch it on: Desk, or choose endgame_zone on).
+ - Squad All Gear   squad mates can wear GearSync gear without being given it (OFF until you switch it on: Desk, or choose squad_all_gear on;
+                    it needs the launcher's Squad gear choice on "All gear").
+ - VanaMenu         /vm character, inventory, equipment, auction house and currency windows with a painting for each job + round menu buttons (OFF until you switch it on: Desk, or choose vanamenu on).
+ - Squad Deep Gambits  smarter stock gambits for squad mates, all 18 jobs (OFF until you switch it on: Desk, or choose squad_deep_gambits on).
+ - SwiftDraw        /swift: draw or put away your weapon without waiting for animations (OFF until you switch it on: Desk, or choose swiftdraw on).
+ - Prime Weapon Skills  makes eleven Prime weapon skills work (OFF until you switch it on: Desk, or choose prime_weaponskills on;
+                    then run INSTALL_ALL once more, so the weapons grant them).
+ - CamFrame         /cf: camera distance, closest zoom and turning speed, in and out of battle (OFF until you switch it on: Desk, or choose camframe on;
+                    use it instead of the launcher's VanaCam: only one can hold the camera).
+ - Prestige         /prestige: a job at 75 goes back to level 1 and all your jobs get a lasting bonus, up to five times a job.
+                    Prestix in Upper Jeuno does it too. It always asks first, and the last one can be taken back.
+ - Extra Jobs       Dancer, Geomancer, Scholar and Rune Fencer for your own character: the Job Mentor in Lower Jeuno (by the Auction
+                    House) unlocks them and teaches their spells (OFF until you switch it on: Desk, or choose dncgeo on;
+                    their gear, jobgear, is switched on with them: its line must say OK, or Rune Fencer cannot wear
+                    anything. If it says XIPivot is not set up, turn on a texture pack in the launcher once). Already have your own Dancer / Geomancer
+                    setup? If the two would clash it says so and changes nothing.
+ - Squad New Jobs   squad mates can be those four jobs too, with their spells and abilities (OFF until you switch it on: Desk, or
+                    choose squad_new_jobs on; your own character must have the job first). A Geomancer mate's Entrust goes to you.
+ - Squad Best Gear  at 75 squad mates choose their gear by best-in-slot guides, in step with your own gear, and their damage is
+                    balanced at 75 (OFF until you switch it on: Desk, or choose squad_best_gear on).
+ - Daily Exp        the "Gain Experience" challenge is always on: 5,000 exp and sparks, again and again, !dailyexp shows it
+                    (OFF until you switch it on: Desk, or choose daily_exp on).
+ - Squad Fresh Call a squad mate you dismiss and call again comes back with full HP and MP and its abilities ready; not one you
+                    dismissed in a fight (OFF until you switch it on: Desk, or choose squad_fresh_call on).
+ - Luopan Light     the game no longer slows down around a Geomancer's luopan: the bubble keeps its ring, floor disc and glow,
+                    and works the same (OFF until you switch it on: Desk, or choose luopan_light on).
+ - Squad Merits     at 75 squad mates get the merits that suit their job (OFF until you switch it on: Desk, or choose squad_merits on).
+ - Skillchain Weakness  skillchains hit up to 15% harder on monsters weak to them (OFF until you switch it on: Desk, or
+                    choose skillchain_weakness on).
+ - Clean Screen     /luopan off hides luopans on your screen, and !words stay out of the chat (OFF until you switch it on: Desk,
+                    or choose clean_screen on).
+ - Port Plus        more teleports in the launcher's /port menu: 17 more home points, 21 more survival guides, Unity warps and Adoulin
+                    waypoints (OFF until you switch it on: Desk, or choose portplus on; it needs the launcher's Fast travel).
+ - Pet Level Exp    full experience with a high-level automaton (OFF until you switch it on: Desk, or choose pet_exp on).
+ - ReShade look     two extra ReShade looks (Realistic, Shadows; Pause = on/off, Shift+Pause = switch).
+Versions in this pack: GearSync+ v0.1.118, Curio Merchant v0.1.36, Augment Artisan+ v0.1.17, Battle Pilot v0.88.1, VanaBar v0.5.10, PartyFrame v0.6.2, MapFrame v0.5.2, Puppet Heal v0.7.9, ReShade look v0.3.0, Blue Mage Plus v0.2.0, CatsEye Damage v0.1.0, CatsEye Jobs v0.3.3, CatsEye Monsters v0.1.0, Endgame Zone v0.22.2, Squad All Gear v0.1.0, VanaMenu v0.4.14, Squad Deep Gambits v0.1.4, SwiftDraw v0.1.2, Prime Weapon Skills v0.1.0, CamFrame v0.4.1, Prestige v0.1.0, Extra jobs v0.7.3, Squad New Jobs v0.3.10, Squad Best Gear v0.2.8, Daily Exp Objective v0.1.1, Pet Level Exp v0.1.0, Squad Fresh Call v0.1.0, Luopan Light v0.1.0, Squad Merits v0.1.1, Skillchain Weakness v0.1.0, Clean Screen v0.1.0, Port Plus v0.1.0
+Nothing else to install: every tool runs with the launcher's own built-in Python.
+NEWER PACK? Unzip it over this folder (replace files) and run INSTALL_ALL.bat again: it upgrades what is older.
+
+INSTALL (first time) and AFTER EVERY XI FOREVER OFFLINE UPDATE - the same one file, nothing to type:
+ 1. Unzip this folder INSIDE your XI Forever Offline folder (next to "XI Forever Offline.exe").
+ 2. Open the launcher (do NOT press PLAY). Close FFXI and STOP the world server.
+ 3. Double-click INSTALL_ALL.bat (AFTER_UPDATE.bat is the same thing). It checks everything (read-only), starts
+    after 5 seconds and installs whatever is missing, one after the other, answering each installer itself.
+    Every installer still refuses while the game or world server runs, makes a backup first and checks its work.
+ 4. When it says so, close the launcher completely (also from the tray). It waits and goes on by itself.
+ 5. Open the launcher, start the world server and press PLAY once (the first PLAY takes a little longer).
+ 6. Run INSTALL_ALL.bat again: every line should say OK.
+In game: /gsgear, /curio, /augment, /pilot, /vb, /pf, /mf, /vm, /swift, /cf, /prestige. If an addon does not show up: /addon load <name> once.
+
+CHOOSE WHAT YOU WANT: leave any add-on out (e.g. VanaBar) in the Battle Pilot Desk (Updates page), or with
+  GearSync\gsrun.bat after_update.py choose <id> off      (list the ids: GearSync\gsrun.bat after_update.py choices)
+A switched-off add-on is not installed or repaired; the others work without it. Your choices stay over newer packs.
+
+GRAPHICS: ReShade itself comes with the launcher: turn on its "FFXI DLSS5 Clarity" graphics option. While that is
+on, the ReShade look line says "left alone" (DLSS5 brings its own ReShade settings) - that is normal.
+
+YOUR OWN CLAUDE: Battle Pilot Desk, Updates page, "Connect your Claude", or double-click CONNECT_CLAUDE.html. It shows step by step how to connect your Claude to this folder.
+HAVE CLAUDE DO IT: open this folder in Claude Code and say "install this pack" - CLAUDE_INSTALL.md tells it how.
+HELP WHILE YOU PLAY: ask Claude Code in this folder to "help me in the game" (CLAUDE_IN_GAME.md). In the game type /claude
+and your words. You switch it on yourself: /pilot, Permissions page (the live connection, and if you want it to use
+commands for you, "Claude has full access while I play"). /claude stop ends that at once.
+WANT TO CHANGE THE CODE? Open this folder in Claude Code: CLAUDE.md explains the pack. Keep a clean copy.
+
+If something says REVIEW: nothing was changed. Send GearSync\after_update_report.json and the report it names.
+Undo: each project has its own ROLLBACK BAT (GearSync: ROLLBACK_JOBGEAR98, ROLLBACK_LATERBOOST100, ROLLBACK_LIMBUS97, ROLLBACK_REFORGED96, ROLLBACK_LOOKS94, ROLLBACK_ULTIMATE94, ROLLBACK_PRIMEWS95, ROLLBACK_WSSKILL88, ROLLBACK_SQUADWS87, ROLLBACK_SQUADAUTO78, ROLLBACK_SQUADROLLS77, ROLLBACK_ODYSSEY75,
+ROLLBACK_GSGEAR70, ROLLBACK_LAC69, ROLLBACK_HASTE66, ROLLBACK_REHOOK72, then ROLLBACK_GEARSYNC73 - in that order).
