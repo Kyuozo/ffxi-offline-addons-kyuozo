@@ -1,0 +1,11 @@
+# Curio Merchant v0.1.36: the private merit zone, one more instance of Mamool Ja Training Grounds.
+# The server adds it to that zone's own data/zones/mamool_ja_training_grounds/instances.yaml (modules/README.md, data
+# patches) because modules/init.txt lists curiomerchant/data; the game's own file is not changed.
+# Its script: scripts/zones/Mamool_Ja_Training_Grounds/instances/vc_merit_zone.lua. Remove with the kit's ROLLBACK.
+
+instances:
+
+  vc_merit_zone:
+    entrance:   bhaflau_thickets
+    time_limit: 255
+    start:      [-60.350, -5.000, 27.670, 46]
